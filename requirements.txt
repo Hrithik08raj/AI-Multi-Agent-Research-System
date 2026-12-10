@@ -1,0 +1,25 @@
+# Web API + Streaming Server
+fastapi>=0.115.0
+uvicorn>=0.30.0
+
+# Core LLM + LangChain ecosystem
+langchain>=0.2.0
+langchain-core>=0.2.0
+
+# LLM
+langchain-google-genai
+
+# Tavily Search Tool
+tavily-python>=0.3.0
+
+# Web scraping
+beautifulsoup4>=4.12.0
+requests>=2.31.0
+lxml>=5.0.0
+
+# Environment variables
+python-dotenv>=1.0.0
+
+# Typing & retries
+pydantic>=2.5.0
+tenacity>=8.2.0
